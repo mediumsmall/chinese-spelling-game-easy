@@ -1,4 +1,4 @@
-# Chinese Spelling Game Basic
+# Chinese Spelling Game Easy
 
 A small English-to-Chinese vocabulary game for 女, 妈妈, 姐姐, and 妹妹,
 with two modes:
